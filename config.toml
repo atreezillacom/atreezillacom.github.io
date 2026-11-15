@@ -103,7 +103,7 @@ uglyURLs = true
         { id = "cloud-devops", name = "Cloud & DevOps" },
         { id = "mobile", name = "Mobile" }
       ]
-      stacks = ["React", "TypeScript", "Go", "Python", "Docker", "PostgreSQL", "FastAPI", "Kubernetes", "AWS", "GraphQL", "Next.js", "Tailwind"]
+      stacks = ["C#", ".NET", "Go", "Python", "Docker", "PostgreSQL", "FastAPI", "Kubernetes", "AWS", "GraphQL", "Next.js", "Tailwind"]
 
     # 2. Розділ "Публікації" (/posts/)
     [params.filters.posts]
