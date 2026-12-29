@@ -13,8 +13,8 @@ uglyURLs = true
   
 [languages]
   [languages.uk]
-    languageCode = 'uk-UA'
-    languageName = 'Українська'
+    locale = 'uk-UA'
+    label = 'Українська'
     weight = 1
     title = 'Портфоліо'
     [languages.uk.params]
@@ -22,8 +22,8 @@ uglyURLs = true
       author = 'elkrot'
 
   [languages.en]
-    languageCode = 'en-US'
-    languageName = 'English'
+    locale = 'en-US'
+    label = 'English'
     weight = 2
     title = 'Portfolio'
     [languages.en.params]
@@ -31,8 +31,8 @@ uglyURLs = true
       author = 'elkrot'
 
   [languages.ru]
-    languageCode = 'ru'
-    languageName = 'Русский'
+    locale = 'ru'
+    label = 'Русский'
     weight = 3
     title = 'Портфолио'
     [languages.ru.params]

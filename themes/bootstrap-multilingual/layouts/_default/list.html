@@ -216,7 +216,7 @@
               <h4 class="card-title fw-bold">
                 <a href="{{ .Permalink }}" class="text-decoration-none text-body-emphasis">{{ .Title }}</a>
               </h4>
-              <p class="card-text text-secondary small mt-2">{{ .Params.summary | default .Summary | default .Description }}</p>
+              <p class="card-text text-secondary small mt-2">{{ .RawSummary | default .Summary | default .Description }}</p>
 
               {{ if gt (len $cardTech) 0 }}
                 <div class="d-flex flex-wrap gap-1 mt-3">

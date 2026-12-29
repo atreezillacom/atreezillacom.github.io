@@ -175,7 +175,7 @@
                 <h5 class="card-title fw-bold">
                   <a href="{{ .Permalink }}" class="text-decoration-none text-body-emphasis">{{ .Title }}</a>
                 </h5>
-                <p class="card-text text-secondary small mt-2">{{ .Params.summary | default .Summary | default .Description }}</p>
+                <p class="card-text text-secondary small mt-2">{{ .RawSummary | default .Summary | default .Description }}</p>
 
                 {{ if gt (len $cardTech) 0 }}
                   <div class="d-flex flex-wrap gap-1 mt-3">
@@ -415,7 +415,7 @@
                 <h5 class="card-title fw-bold">
                   <a href="{{ .Permalink }}" class="text-decoration-none text-body-emphasis">{{ .Title }}</a>
                 </h5>
-                <p class="card-text text-secondary small">{{ .Params.summary | default .Summary | default .Description }}</p>
+                <p class="card-text text-secondary small">{{ .RawSummary | default .Summary | default .Description }}</p>
 
                 {{ if gt (len $pTags) 0 }}
                   <div class="d-flex flex-wrap gap-1 mt-3">
@@ -633,7 +633,7 @@
                 <h5 class="card-title fw-bold">
                   <a href="{{ .Permalink }}" class="text-decoration-none text-body-emphasis">{{ .Title }}</a>
                 </h5>
-                <p class="card-text text-secondary small">{{ .Params.summary | default .Summary | default .Description }}</p>
+                <p class="card-text text-secondary small">{{ .RawSummary | default .Summary | default .Description }}</p>
 
                 {{ if gt (len $lTags) 0 }}
                   <div class="d-flex flex-wrap gap-1 mt-3">
@@ -869,7 +869,7 @@
                 <h5 class="card-title fw-bold">
                   <a href="{{ .Permalink }}" class="text-decoration-none text-body-emphasis">{{ .Title }}</a>
                 </h5>
-                <p class="card-text text-secondary small">{{ .Params.summary | default .Summary | default .Description }}</p>
+                <p class="card-text text-secondary small">{{ .RawSummary | default .Summary | default .Description }}</p>
 
                 {{ if gt (len $bTags) 0 }}
                   <div class="d-flex flex-wrap gap-1 mt-3">
@@ -1046,7 +1046,7 @@
             <h5 class="fw-bold mb-1">
               <a href="{{ .Permalink }}" class="text-decoration-none text-body-emphasis">{{ .Title }}</a>
             </h5>
-            <p class="text-secondary small mb-2">{{ .Params.summary | default .Summary | default .Description | truncate 180 }}</p>
+            <p class="text-secondary small mb-2">{{ .RawSummary | default .Summary | default .Description | truncate 180 }}</p>
             {{ $cTags := slice }}
             {{ range .GetTerms "tags" }}
               {{ $cTags = $cTags | append (dict "name" .LinkTitle "url" .RelPermalink) }}
