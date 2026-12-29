@@ -123,3 +123,11 @@
   transform: translate(-50%, 0) scale(1.35);
   background-color: var(--bs-primary);
 }
+
+.article-content img,
+.post-content img,
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
